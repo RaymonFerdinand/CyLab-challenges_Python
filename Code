@@ -1,3 +1,14 @@
+#runme1 code
+
+#!/usr/bin/python3
+################################################################################
+# Python script which just prints the flag
+################################################################################
+
+flag ='academy{run_s4n1ty_run}'
+print(flag)
+
+
 # fixme1 original code
 
 import random
@@ -19,7 +30,7 @@ flag = str_xor(flag_enc, 'enkidu')
     print('That is correct! Here\'s your flag: ' + flag) #print statement has wrong indentation
 
 
-#updated indent to get the flag
+# updated indent to get the flag
 
 import random
 
